@@ -18,3 +18,6 @@ test('empty input is rejected', () => {
   assert.throws(() => transform('  '));
   assert.notEqual(spawnSync(process.execPath, [cli], {input: ''}).status, 0);
 });
+test('total weight has no floating-point noise', () => {
+  assert.ok(transform('A | 1 | 0.1\nB | 1 | 0.2').endsWith('\nTotal weight: 0.3'));
+});

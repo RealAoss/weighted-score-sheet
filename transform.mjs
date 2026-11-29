@@ -12,5 +12,5 @@ export function transform(s) {
         sum += f[1] * f[2];
         weight += +f[2]
     }
-    return 'Weighted mean: ' + (sum / weight).toFixed(3) + '\nTotal weight: ' + weight
+    return 'Weighted mean: ' + (sum / weight).toFixed(3) + '\nTotal weight: ' + (+weight.toFixed(6))
 }
